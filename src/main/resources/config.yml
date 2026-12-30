@@ -1,0 +1,42 @@
+# Cooldowns in seconds (0 = disabled)
+cooldowns:
+  heal: 10
+  feed: 10
+  spawn: 5
+  launch: 5
+
+launch:
+  max-blocks: 100
+
+# MiniMessage formatting supported (https://docs.advntr.dev/minimessage/format.html)
+messages:
+  no-permission: "<red>You do not have permission to do that."
+  player-only: "<red>Only players can run this command."
+  player-not-found: "<red>Player '%player%' was not found."
+  on-cooldown: "<red>Please wait %time%s before using this command again."
+
+  heal-self: "<green>You have been healed!"
+  heal-other-sender: "<green>You healed %player%."
+  heal-other-target: "<green>You were healed by %sender%."
+
+  feed-self: "<green>You have been fed!"
+  feed-other-sender: "<green>You fed %player%."
+  feed-other-target: "<green>You were fed by %sender%."
+
+  spawn-set: "<green>Spawn location has been set!"
+  spawn-not-set: "<red>Spawn has not been set yet."
+  spawn-world-missing: "<red>The spawn world is not loaded."
+  spawn-teleported: "<green>Teleported to spawn!"
+
+  launch-usage: "<red>Usage: /%label% <player> <blocks>"
+  launch-invalid-number: "<red>Please enter a valid number of blocks (1 - %max%)."
+  launch-sender: "<green>Launched %player% %blocks% blocks into the air!"
+  launch-target: "<yellow>You were launched into the air!"
+
+spawn:
+  world: ""
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0

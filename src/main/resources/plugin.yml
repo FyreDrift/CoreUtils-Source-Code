@@ -1,0 +1,65 @@
+name: CoreUtils
+version: 1.0.0
+main: com.fyre.coreutils.CoreUtils
+api-version: '1.21'
+description: Simple utility plugin for Paper 1.21+.
+
+commands:
+  heal:
+    description: Heal yourself or another player.
+    aliases: [h]
+    permission: coreutils.heal
+  feed:
+    description: Feed yourself or another player.
+    aliases: [eat]
+    permission: coreutils.feed
+  setspawn:
+    description: Set the server spawn location.
+    aliases: [ss]
+    permission: coreutils.setspawn
+  spawn:
+    description: Teleport to the server spawn.
+    aliases: [hub]
+    permission: coreutils.spawn
+  launch:
+    description: Launch a player vertically by a number of blocks.
+    aliases: [throw]
+    permission: coreutils.launch
+
+permissions:
+  coreutils.*:
+    description: Grants access to all CoreUtils permissions.
+    default: op
+    children:
+      coreutils.heal: true
+      coreutils.heal.others: true
+      coreutils.feed: true
+      coreutils.feed.others: true
+      coreutils.setspawn: true
+      coreutils.spawn: true
+      coreutils.launch: true
+      coreutils.bypass.cooldown: true
+  coreutils.heal:
+    description: Allows healing yourself.
+    default: op
+  coreutils.heal.others:
+    description: Allows healing other players.
+    default: op
+  coreutils.feed:
+    description: Allows feeding yourself.
+    default: op
+  coreutils.feed.others:
+    description: Allows feeding other players.
+    default: op
+  coreutils.setspawn:
+    description: Allows setting the spawn point.
+    default: op
+  coreutils.spawn:
+    description: Allows teleporting to spawn.
+    default: true
+  coreutils.launch:
+    description: Allows launching players vertically.
+    default: op
+  coreutils.bypass.cooldown:
+    description: Bypasses all command cooldowns.
+    default: op
